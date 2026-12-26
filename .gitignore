@@ -1,0 +1,8 @@
+output/
+_sandbox/
+*-kit/
+*.tar.gz
+transcripts.tar.gz
+node_modules/
+.DS_Store
+Thumbs.db
